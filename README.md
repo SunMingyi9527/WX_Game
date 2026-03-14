@@ -43,6 +43,11 @@
 └── project.private.config.json                // 项目个人配置
 ```
 
+##运行方式
+
+下载微信开发者工具：https://developers.weixin.qq.com/miniprogram/dev/devtools/download.html?spm=5176.28103460.0.0.31d275519wj60Z
+点击左侧小游戏，下载github源码，导入编译后（ctrl+s）即可运行
+
 ## 使用声明
 
 1. **非商业用途**：本项目代码及相关资料仅供个人学习、研究使用，不得用于任何商业目的。
